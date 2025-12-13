@@ -2,6 +2,16 @@
 
 A modern, offline-first React Native application for managing tasks and notes with voice recording capabilities, built with Expo and TypeScript.
 
+## View here
+
+```bash
+https://appetize.io/app/b_jwqgo7kvpigz4i5g3mbvnc6kda
+```
+## Download the APK here
+
+```bash
+https://expo.dev/accounts/thankgod_uzochukwu/projects/to-do_app/builds/bdc95098-ed35-4005-9570-8dc912585234
+```
 ## Features
 
 ### 📝 Note Management
@@ -43,35 +53,6 @@ A modern, offline-first React Native application for managing tasks and notes wi
   - expo-blur for glass morphism effects
   - react-native-markdown-display for rendering
   - @expo/vector-icons for iconography
-
-## Project Structure
-
-```
-to-do_app/
-├── app/
-│   ├── _layout.tsx                 # Root layout with ThemeProvider
-│   └── (tabs)/
-│       ├── _layout.tsx             # Tab navigation configuration
-│       ├── home/
-│       │   ├── _layout.tsx         # Stack navigation for notes
-│       │   ├── index.tsx           # Notes list screen
-│       │   ├── create.tsx          # Text note creation
-│       │   ├── record.tsx          # Voice recording screen
-│       │   └── [id].tsx            # Note detail/edit view
-│       ├── tasks.tsx               # Task management screen
-│       └── explore.tsx             # Settings screen
-├── components/
-│   ├── BackgroundWrapper.tsx       # Theme-aware gradient background
-│   └── GlassCard.tsx               # Reusable glass morphism card
-├── contexts/
-│   └── ThemeContext.tsx            # Global theme state management
-├── utils/
-│   ├── noteStorage.ts              # Note CRUD operations
-│   ├── taskStorage.ts              # Task CRUD operations
-│   └── themeStorage.ts             # Theme persistence
-└── assets/
-    └── images/                     # App icons and images
-```
 
 ## Installation
 
@@ -139,24 +120,6 @@ to-do_app/
 2. **Text Notes**: View formatted content, edit or delete
 3. **Voice Notes**: Play/pause audio, view duration, delete
 
-## Development
-
-### Key Dependencies
-
-```json
-{
-  "@react-navigation/native": "^6.0.2",
-  "expo": "~54.0.0",
-  "expo-av": "~15.0.3",
-  "expo-blur": "~15.0.8",
-  "expo-linear-gradient": "~15.0.8",
-  "expo-router": "^4.0.15",
-  "nativewind": "^4.2.1",
-  "react-native": "0.76.5",
-  "react-native-markdown-display": "^7.0.2",
-  "@react-native-async-storage/async-storage": "^2.2.0"
-}
-```
 
 ### Scripts
 
@@ -236,20 +199,10 @@ npx expo start --clear
 - [ ] Collaboration features
 - [ ] Rich text editor
 
-## Contributing
-
-Contributions are welcome! Please follow these steps:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
 ## License
 
 This project is licensed under the MIT License.
 
 ---
 
-**Built with ❤️ ThankGod using React Native and Expo**
+**Built with ❤️ by ThankGod using React Native and Expo**
